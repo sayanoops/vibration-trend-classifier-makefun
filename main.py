@@ -23,4 +23,4 @@ if n>=15 and t[-1]-t[0]>=14:
                     onset=t[i]
             break
 o=os.getenv('MAKEFUN_OUTPUT_DIR','/output')
-json.dump(dict(label=label,onset_time=onset),open(o+f[f.rindex('/'):-2]+'out','w'))
+print(json.dumps(dict(label=label,onset_time=onset)),file=open(o+f[f.rindex('/'):-2]+'out','w'))
